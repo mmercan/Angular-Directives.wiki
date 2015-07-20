@@ -1,3 +1,5 @@
+`<div style="background-color:#5D9CEC;"> <div>`
+
 @bluejeans: #5D9CEC;
 @bluejeans-dark :#4A89DC;
 @aqua:#4FC1E9;
